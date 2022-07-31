@@ -1,3 +1,5 @@
+```` import {} from 'component-decorators````
+
 ### `@Component({ options })`
 
 Options
